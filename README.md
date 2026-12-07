@@ -1,3 +1,2 @@
 - Contact me on [X](https://x.com/tyneslol)
 - PGP Key: [1492 FC9C 69EC 220A D93C 73E1 8DDC FA3D DA51 F677](https://keys.openpgp.org/search?q=mark.tyneway%40proton.me)
-- Pay me with [ZEC](https://zcash.me/tynes)
